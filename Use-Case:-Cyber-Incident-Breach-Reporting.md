@@ -5,7 +5,7 @@
 **Abstraction Level (High, Medium or Low)**: High
 
 **Related Use Cases**: 
-* Sub-use-case of Share Cyber Threat Information
+* Sub-use-case of [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
 
 **Description**: A tool consumes various event alerts and correlates into an incident record. Correlated incident is converted to VERIS framework, commensurate to the fidelity of the raw data. After initial conversion, the incident is assigned to a human analyst who will add additional analysis. Final output for each incident is in a consumable, actionable format. 
 
