@@ -1,15 +1,15 @@
 
 # Use cases identified for STIX include:
 
-1. [Analyzing Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Analyzing-Cyber-Threats)
-  1. [Cyber Breach Analysis and Categorization](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Breach-Analysis-and-Categorization)
-2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/specifications/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
-3. [Managing Cyber Threat Response Activities](https://github.com/STIXProject/specifications/wiki/Use-Case:-Managing-Cyber-Threat-Response-Activities)
-  1. [Cyber Threat Prevention](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Threat-Prevention)
-  2. [Cyber Threat Detection](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Threat-Detection)
-  3. [Incident Response](https://github.com/STIXProject/specifications/wiki/Incident-Response)
-    1. [Cyber Incident Breach Reporting](https://github.com/STIXProject/specifications/wiki/Use-Case:-Cyber-Incident-Breach-Reporting)
-4. [Share Cyber Threat Information](https://github.com/STIXProject/specifications/wiki/Use-Case:-Share-Cyber-Threat-Information)
+1. [Analyzing Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Analyzing-Cyber-Threats)
+  1. [Cyber Breach Analysis and Categorization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Breach-Analysis-and-Categorization)
+2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
+3. [Managing Cyber Threat Response Activities](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Managing-Cyber-Threat-Response-Activities)
+  1. [Cyber Threat Prevention](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Prevention)
+  2. [Cyber Threat Detection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Detection)
+  3. [Incident Response](https://github.com/STIXProject/use-cases/wiki/Incident-Response)
+    1. [Cyber Incident Breach Reporting](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Incident-Breach-Reporting)
+4. [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
 
 
 
