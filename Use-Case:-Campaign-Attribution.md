@@ -1,8 +1,8 @@
 ### Campaign Attribution
 
-**Abstraction Level (High, Medium or Low)**: High (replace with your value)
+**Abstraction Level (High, Medium or Low)**: High
 
-**Related Use Cases**: Related use case (replace with your content)
+**Related Use Cases**: Sub-use-case of [Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attribution-Analysis)
 
 **Description**: Use case objective and flow description (replace with your content)
 
