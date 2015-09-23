@@ -83,7 +83,7 @@
       1. [Indicator Extraction](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction)
       2. [Indicator Efficacy Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Efficacy-Analysis)
     7. [Incident TTP Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-TTP-Analysis)
-    8. [Incident Attribution Analysis]()
+    8. [Incident Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Attribution-Analysis)
     9. [Intended Effect Analysis]()
     10. [Incident Comparative Analysis]()
     11. [COA Selection]()
