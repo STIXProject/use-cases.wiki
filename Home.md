@@ -20,7 +20,7 @@
     2. [Malware Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Analysis-and-Characterization)
       1. [Malware structural analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Structural-Analysis)
       2. [Malware behavioral analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Behavioral-Analysis)
-      3. [Malware Reverse Engineering]()
+      3. [Malware Reverse Engineering](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Reverse-Engineering)
       4. [Malware Comparative Analysis]()
         1. [Malware Family/Lineage Analysis]()
       5. [Collaborative Malware Analysis]()
