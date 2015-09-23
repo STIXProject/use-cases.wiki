@@ -26,7 +26,7 @@
       5. [Collaborative Malware Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Collaborative-Malware-Analysis)
     3. [Exploit Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Analysis-and-Characterization)
       1. [Exploit Reverse Engineering](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Reverse-Engineering)
-    4. [Attack Tool Analysis and Characterization]()
+    4. [Attack Tool Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Analysis-and-Characterization)
       1. [Attack Tool Characterization]()
       2. [Attack Tool Attribution Analysis]()
       3. [Attack Tool Comparative Analysis]()
