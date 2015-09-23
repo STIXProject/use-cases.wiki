@@ -44,7 +44,7 @@
       4. [Victim Targeting by Technical Context Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-by-Technical-Context-Characterization)
     8. [TTP Exploit Targeting Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Exploit-Targeting-Analysis-and-Characterization)
       1. [TTP Targeted Vulnerability Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Vulnerability-Identification)
-      2. [TTP Targeted Weakness Identification]()
+      2. [TTP Targeted Weakness Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Weakness-Identification)
       3. [TTP Targeted Confifguration Identification]()
     9. [Kill Chain Analysis]()
       1. [Kill Chain Characterization]()
