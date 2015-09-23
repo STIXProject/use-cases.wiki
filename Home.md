@@ -53,7 +53,7 @@
   3. [Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Analysis)
     1. [Indicator Extraction from Digital Forensics Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-Digital-Forensics-Analysis)
     2. [Indicator Extraction from Malware Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-Malware-Analysis)
-    3. [Indicator Extraction from Sensor/Log Data]()
+    3. [Indicator Extraction from Sensor or Log Data](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-Sensor-or-Log-Data)
     4. [Indicator Extraction from CTI]()
     5. [Indicator Composition Analysis]()
     6. [Indicator-to-KillChain Mapping Analysis]()
