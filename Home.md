@@ -9,7 +9,7 @@
     4. [Threat Actor Modus Operandi Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Modus-Operandi-Analysis)
       1. [Threat Actor Kill Chain Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Kill-Chain-Analysis)
       2. [TTP-to-KillChain Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-to-KillChain-Mapping-Analysis)
-      3. [Kill Chain Temporal Analysis]()
+      3. [Kill Chain Temporal Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Temporal-Analysis)
     5. [Threat Actor Predictive Intent Analysis]()
     6. [Attribution Analysis]()
       1. [Incident Attribution]()
