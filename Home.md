@@ -2,7 +2,7 @@
 # Use cases identified for STIX include:
 
 1. [Analyzing Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Analyzing-Cyber-Threats)
-  1. [Threat Actor Characterization]()
+  1. [Threat Actor Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Characterization)
     1. [Threat Actor Identity Analysis]()
     2. [Threat Actor Motivation Analysis]()
     3. [Threat Actor Capability Analysis]()
