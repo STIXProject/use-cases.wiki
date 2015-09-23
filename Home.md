@@ -11,7 +11,7 @@
       2. [TTP-to-KillChain Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-to-KillChain-Mapping-Analysis)
       3. [Kill Chain Temporal Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Temporal-Analysis)
     5. [Threat Actor Predictive Intent Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Predictive-Intent-Analysis)
-    6. [Attribution Analysis]()
+    6. [Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attribution-Analysis)
       1. [Incident Attribution]()
       2. [Campaign Attribution]()
   2. [TTP Analysis]()
