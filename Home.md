@@ -85,7 +85,7 @@
     7. [Incident TTP Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-TTP-Analysis)
     8. [Incident Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Attribution-Analysis)
     9. [Intended Effect Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Intended-Effect-Analysis)
-    10. [Incident Comparative Analysis]()
+    10. [Incident Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Comparative-Analysis)
     11. [COA Selection]()
   6. [Exploit Target Analysis]()
     1. [Vulnerability Characterization]()
