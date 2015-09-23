@@ -1,8 +1,8 @@
 ### Threat Actor Identity Analysis
 
-**Abstraction Level (High, Medium or Low)**: High (replace with your value)
+**Abstraction Level (High, Medium or Low)**: Medium
 
-**Related Use Cases**: Related use case (replace with your content)
+**Related Use Cases**: Sub-use-case of [Threat Actor Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Characterization)
 
 **Description**: Use case objective and flow description (replace with your content)
 
