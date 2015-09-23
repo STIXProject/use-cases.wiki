@@ -99,7 +99,7 @@
     2. [COA Mapping to Purpose](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Mapping-to-Purpose)
   8. [CTI Report Scoping and Aggregation](https://github.com/STIXProject/use-cases/wiki/Use-Case:-CTI-Report-Scoping-and-Aggregation)
   9. [Identifying Relationships Between Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Relationships-between-Content)
-    1. [Identifying Duplicate Content]()
+    1. [Identifying Duplicate Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Duplicate-Content)
       1. [Identifying Exact Duplicate Content from the Same Producer]()
       2. [Identifying Exact Duplicate Content from a different Producer]()
       3. [Identifying Partially Duplicate Content]()
