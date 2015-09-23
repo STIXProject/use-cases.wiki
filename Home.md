@@ -104,7 +104,7 @@
       2. [Identifying Exact Duplicate Content from a different Producer](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Exact-Duplicate-Content-from-a-different-Producer)
       3. [Identifying Partially Duplicate Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Partially-Duplicate-Content)
   10. [Asserting Relationships Between Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Asserting-Relationships-Between-Content)
-    1. [Qualifying Asserted Relationship Confidence]()
+    1. [Qualifying Asserted Relationship Confidence](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Qualifying-Asserted-Relationship-Confidence)
   11. [Cyber Breach Analysis and Categorization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Breach-Analysis-and-Categorization)
 2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
   1. [Specifying Network Indicator Patterns for Cyber Threats]()
