@@ -34,7 +34,7 @@
     5. [Attack Infrastructure Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Analysis-and-Characterization)
       1. [Attack Infrastructure Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Characterization)
       2. [Attack Infrastructure Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Attribution-Analysis)
-      3. [Attack Infrastructure Comparative Analysis]()
+      3. [Attack Infrastructure Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Comparative-Analysis)
         1. [Attack Infrastructure Family/Lineage Analysis]()
     6. [Attacker Persona Analysis and Characterization]()
     7. [Victim Targeting Analysis and Characterization]()
