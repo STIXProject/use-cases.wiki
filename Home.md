@@ -33,7 +33,7 @@
         1. [Attack Tool Family/Lineage Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Family-Lineage-Analysis)
     5. [Attack Infrastructure Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Analysis-and-Characterization)
       1. [Attack Infrastructure Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Characterization)
-      2. [Attack Infrastructure Attribution Analysis]()
+      2. [Attack Infrastructure Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Attribution-Analysis)
       3. [Attack Infrastructure Comparative Analysis]()
         1. [Attack Infrastructure Family/Lineage Analysis]()
     6. [Attacker Persona Analysis and Characterization]()
