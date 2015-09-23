@@ -24,7 +24,7 @@
       4. [Malware Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Comparative-Analysis)
         1. [Malware Family/Lineage Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Family-Lineage-Analysis)
       5. [Collaborative Malware Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Collaborative-Malware-Analysis)
-    3. [Exploit Analysis and Characterization]()
+    3. [Exploit Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Analysis-and-Characterization)
       1. [Exploit Reverse Engineering]()
     4. [Attack Tool Analysis and Characterization]()
       1. [Attack Tool Characterization]()
