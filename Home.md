@@ -14,7 +14,7 @@
     6. [Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attribution-Analysis)
       1. [Incident Attribution](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Attribution)
       2. [Campaign Attribution](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Attribution)
-  2. [TTP Analysis]()
+  2. [TTP Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Analysis)
     1. [Attack Pattern Analysis and Characterization]()
       1. [Attack Pattern Comparative Analysis]()
     2. [Malware Analysis and Characterization]()
