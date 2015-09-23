@@ -73,7 +73,7 @@
     4. [Campaign Motivation Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Motivation-Analysis)
     5. [Campaign Victim Targeting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Victim-Targeting-Analysis)
   5. [Incident Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Analysis)
-    1. [Incident Timeline Analysis]()
+    1. [Incident Timeline Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Timeline-Analysis)
     2. [Incident Categorization Analysis]()
     3. [Asset Risk Analysis]()
       1. [Asset Risk Characterization]()
