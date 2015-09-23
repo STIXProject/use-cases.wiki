@@ -62,7 +62,7 @@
       2. [Indicator Deduplication](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Deduplication)
     8. [Indicator Sighting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Sighting-Analysis)
       1. [Victim Targeting Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-Analysis-and-Characterization)
-    9. [COA Selection]()
+    9. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:COA-Selection)
       1. [Automated COA Selection]()
       2. [Automated COA Transformation]()
       3. [Automated COA Deployment]()
