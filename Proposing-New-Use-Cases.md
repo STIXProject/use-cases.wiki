@@ -1,0 +1,34 @@
+
+## To propose a new use case please:
+
+1. create a new wiki page
+2. title the page "Use Case:" followed by your use case title
+3. copy and paste the following outline into the new page
+4. fill in the appropriate content
+5. edit the use cases home page and add your new use case to the list as a link to your new use case page
+
+*****************
+
+### Use case title (replace with your title)
+
+**Abstraction Level (High, Medium or Low)**: High (replace with your value)
+
+**Related Use Cases**: Related use case (replace with your content)
+
+**Description**: Use case objective and flow description (replace with your content)
+
+**Stakeholders/Goals**:
+* Stakeholder: Stakeholder description (replace with your content)
+ * Goal: Goal description (replace with your content)
+
+**Preconditions:**
+
+1. Precondition description (replace with your content)
+
+**Dependencies:**
+
+1. Dependency description (replace with your content)
+
+**Main Success Scenario**:
+
+1. Scenario description (replace with your content)
