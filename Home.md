@@ -90,7 +90,7 @@
   6. [Exploit Target Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Target-Analysis)
     1. [Vulnerability Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Vulnerability-Characterization)
     2. [Weakness Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Weakness-Characterization)
-    3. [Configuration Characterization]()
+    3. [Configuration Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Configuration-Characterization)
     4. [Exploit Target Susceptibility Analysis]()
     5. [COA Selection]()
   7. [COA Analysis]()
