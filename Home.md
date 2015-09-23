@@ -65,7 +65,7 @@
     9. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:COA-Selection)
       1. [Automated COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Automated-COA-Selection)
       2. [Automated COA Transformation](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Automated-COA-Transformation)
-      3. [Automated COA Deployment]()
+      3. [Automated COA Deployment](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Automated-COA-Deployment)
   4. [Campaign Analysis]()
     1. [Campaign TTP Mapping Analysis]()
     2. [Campaign Incident Mapping Analysis]()
