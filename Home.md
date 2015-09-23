@@ -78,7 +78,7 @@
     3. [Asset Risk Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Asset-Risk-Analysis)
       1. [Asset Risk Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Asset-Risk-Characterization)
     4. [Incident Impact Assessment](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Impact-Assessment)
-    5. [Incident Victim Targeting Analysis]()
+    5. [Incident Victim Targeting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Victim-Targeting-Analysis)
     6. [Incident Indicator Analysis]()
       1. [Indicator Extraction]()
       2. [Indicator Efficacy Analysis]()
