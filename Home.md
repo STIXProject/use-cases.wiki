@@ -81,7 +81,7 @@
     5. [Incident Victim Targeting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Victim-Targeting-Analysis)
     6. [Incident Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Indicator-Analysis)
       1. [Indicator Extraction](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction)
-      2. [Indicator Efficacy Analysis]()
+      2. [Indicator Efficacy Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Efficacy-Analysis)
     7. [Incident TTP Analysis]()
     8. [Incident Attribution Analysis]()
     9. [Intended Effect Analysis]()
