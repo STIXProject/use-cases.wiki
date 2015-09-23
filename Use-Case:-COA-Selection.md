@@ -8,6 +8,8 @@ Sub-use-case of [Indicator Analysis](https://github.com/STIXProject/use-cases/wi
 
 Sub-use-case of [Incident Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Analysis)
 
+Sub-use-case of [Exploit Target Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Target-Analysis)
+
 **Description**: Use case objective and flow description (replace with your content)
 
 **Stakeholders/Goals**:
