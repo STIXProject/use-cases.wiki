@@ -101,7 +101,7 @@
   9. [Identifying Relationships Between Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Relationships-between-Content)
     1. [Identifying Duplicate Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Duplicate-Content)
       1. [Identifying Exact Duplicate Content from the Same Producer](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Exact-Duplicate-Content-from-the-Same-Producer)
-      2. [Identifying Exact Duplicate Content from a different Producer]()
+      2. [Identifying Exact Duplicate Content from a different Producer](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Exact-Duplicate-Content-from-a-different-Producer)
       3. [Identifying Partially Duplicate Content]()
   10. [Asserting Relationships Between Content]()
     1. [Qualifying Asserted Relationship Confidence]()
