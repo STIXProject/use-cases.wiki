@@ -93,7 +93,7 @@
     3. [Configuration Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Configuration-Characterization)
     4. [Exploit Target Susceptibility Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Target-Susceptibility-Analysis)
     5. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
-  7. [COA Analysis]()
+  7. [COA Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Analysis)
     1. [COA Characterization]()
       1. [COA Structured Characterization]()
     2. [COA Mapping to Purpose]()
