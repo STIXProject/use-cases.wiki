@@ -97,7 +97,7 @@
     1. [COA Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Characterization)
       1. [COA Structured Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Structured-Characterization)
     2. [COA Mapping to Purpose](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Mapping-to-Purpose)
-  8. [CTI Report Scoping and Aggregation]()
+  8. [CTI Report Scoping and Aggregation](https://github.com/STIXProject/use-cases/wiki/Use-Case:-CTI-Report-Scoping-and-Aggregation)
   9. [Identifying Relationships Between Content]()
     1. [Identifying Duplicate Content]()
       1. [Identifying Exact Duplicate Content from the Same Producer]()
