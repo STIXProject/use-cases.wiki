@@ -51,7 +51,7 @@
       2. [Kill Chain Temporal Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Temporal-Analysis)
       3. [TTP-to-KillChain Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-to-KillChain-Mapping-Analysis)
   3. [Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Analysis)
-    1. [Indicator Extraction from Digital Forensics Analysis]()
+    1. [Indicator Extraction from Digital Forensics Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-Digital-Forensics-Analysis)
     2. [Indicator Extraction from Malware Analysis]()
     3. [Indicator Extraction from Sensor/Log Data]()
     4. [Indicator Extraction from CTI]()
