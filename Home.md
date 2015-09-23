@@ -59,7 +59,7 @@
     6. [Indicator-to-KillChain Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-to-KillChain-Mapping-Analysis)
     7. [Indicator Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Comparative-Analysis)
       1. [Indicator Duplication Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Duplication-Identification)
-      2. [Indicator Deduplication]()
+      2. [Indicator Deduplication](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Deduplication)
     8. [Indicator Sighting Analysis]()
       1. [Victim Targeting Analysis]()
     9. [COA Selection]()
