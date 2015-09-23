@@ -17,7 +17,7 @@
   2. [TTP Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Analysis)
     1. [Attack Pattern Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Pattern-Analysis-and-Characterization)
       1. [Attack Pattern Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Pattern-Comparative-Analysis)
-    2. [Malware Analysis and Characterization]()
+    2. [Malware Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Analysis-and-Characterization)
       1. [Malware structural analysis]()
       2. [Malware behavioral analysis]()
       3. [Malware Reverse Engineering]()
