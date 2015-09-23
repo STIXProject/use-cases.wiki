@@ -1,4 +1,4 @@
-### Indicator Extraction from Sensor/Log Data
+### Indicator Extraction from Sensor or Log Data
 
 **Abstraction Level (High, Medium or Low)**: Medium
 
