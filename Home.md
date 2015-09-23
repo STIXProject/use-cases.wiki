@@ -71,7 +71,7 @@
     2. [Campaign Incident Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Incident-Mapping-Analysis)
     3. [Campaign Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Attribution)
     4. [Campaign Motivation Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Motivation-Analysis)
-    5. [Campaign Victim Targeting Analysis]()
+    5. [Campaign Victim Targeting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Victim-Targeting-Analysis)
   5. [Incident Analysis]()
     1. [Incident Timeline Analysis]()
     2. [Incident Categorization Analysis]()
