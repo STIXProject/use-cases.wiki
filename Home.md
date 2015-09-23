@@ -88,7 +88,7 @@
     10. [Incident Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Comparative-Analysis)
     11. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
   6. [Exploit Target Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Target-Analysis)
-    1. [Vulnerability Characterization]()
+    1. [Vulnerability Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Vulnerability-Characterization)
     2. [Weakness Characterization]()
     3. [Configuration Characterization]()
     4. [Exploit Target Susceptibility Analysis]()
