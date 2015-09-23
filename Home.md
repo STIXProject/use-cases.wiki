@@ -95,7 +95,7 @@
     5. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
   7. [COA Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Analysis)
     1. [COA Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Characterization)
-      1. [COA Structured Characterization]()
+      1. [COA Structured Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Structured-Characterization)
     2. [COA Mapping to Purpose]()
   8. [CTI Report Scoping and Aggregation]()
   9. [Identifying Relationships Between Content]()
