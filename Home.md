@@ -28,7 +28,7 @@
       1. [Exploit Reverse Engineering](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Reverse-Engineering)
     4. [Attack Tool Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Analysis-and-Characterization)
       1. [Attack Tool Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Characterization)
-      2. [Attack Tool Attribution Analysis]()
+      2. [Attack Tool Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Attribution-Analysis)
       3. [Attack Tool Comparative Analysis]()
         1. [Attack Tool Family/Lineage Analysis]()
     5. [Attack Infrastructure Analysis and Characterization]()
