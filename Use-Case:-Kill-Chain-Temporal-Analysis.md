@@ -3,7 +3,9 @@
 **Abstraction Level (High, Medium or Low)**: Medium
 
 **Related Use Cases**: 
+
 Sub-use-case of [Threat Actor Modus Operandi Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Modus-Operandi-Analysis)
+
 Sub-use-case of [Kill Chain Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Analysis)
 
 **Description**: Use case objective and flow description (replace with your content)
