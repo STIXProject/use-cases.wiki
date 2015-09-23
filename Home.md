@@ -46,7 +46,7 @@
       1. [TTP Targeted Vulnerability Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Vulnerability-Identification)
       2. [TTP Targeted Weakness Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Weakness-Identification)
       3. [TTP Targeted Confifguration Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Configuration-Identification)
-    9. [Kill Chain Analysis]()
+    9. [Kill Chain Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Analysis)
       1. [Kill Chain Characterization]()
       2. [Kill Chain Temporal Analysis]()
       3. [TTP-to-KillChain Mapping Analysis]()
