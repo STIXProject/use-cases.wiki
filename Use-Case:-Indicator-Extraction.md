@@ -2,7 +2,11 @@
 
 **Abstraction Level (High, Medium or Low)**: High
 
-**Related Use Cases**: Sub-use-case of [Incident Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Indicator-Analysis)
+**Related Use Cases**: 
+
+Sub-use-case of [Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Analysis)
+
+Sub-use-case of [Incident Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Indicator-Analysis)
 
 **Description**: Use case objective and flow description (replace with your content)
 
