@@ -41,7 +41,7 @@
     2. [Receive content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Receive-Content)
     3. [Content Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Content-Comparative-Analysis)
     4. [Reshare content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Reshare-Content)
-  3. [Cyber Threat Indicator Sharing]()
+  3. [Cyber Threat Indicator Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Indicator-Sharing)
   4. [Indicator Sighting Reporting]()
   5. [Malware Analysis Sharing]()
   6. [Holistic Threat Intelligence Report Sharing]()
