@@ -11,7 +11,7 @@
     5. [Attack Infrastructure Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Analysis-and-Characterization)
     6. [Victim Targeting Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-Analysis-and-Characterization)
   3. [Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Analysis)
-    1. [Indicator Extraction]()
+    1. [Indicator Extraction](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction)
     2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
     3. [Indicator Contextualization]()
     4. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
