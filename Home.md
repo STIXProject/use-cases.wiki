@@ -45,7 +45,7 @@
   4. [Indicator Sighting Reporting](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Sighting-Reporting)
   5. [Malware Analysis Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Analysis-Sharing)
   6. [Holistic Threat Intelligence Report Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Holistic-Threat-Intelligence-Report-Sharing)
-  7. [Shared Content Source Assessment]()
+  7. [Shared Content Source Assessment](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Shared-Content-Source-Assessment)
   8. [Managing Content Control]()
   9. [Security Tool Integration](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Security-Tool-Integration)
 
