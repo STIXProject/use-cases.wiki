@@ -38,7 +38,7 @@
   1. [Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Negotiation-Agreement-on-Technical-Factors-for-Cyber-Threat-Information-Exchange)
   2. [Management of Content Sharing Over Time](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Management-of-Content-Sharing-Over-Time)
     1. [Publish content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Publish-Content)
-    2. [Receive content]()
+    2. [Receive content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Receive-Content)
     3. [Content Comparative Analysis]()
     4. [Reshare content]()
   3. [Cyber Threat Indicator Sharing]()
