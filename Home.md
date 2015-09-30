@@ -43,7 +43,7 @@
     4. [Reshare content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Reshare-Content)
   3. [Cyber Threat Indicator Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Indicator-Sharing)
   4. [Indicator Sighting Reporting](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Sighting-Reporting)
-  5. [Malware Analysis Sharing]()
+  5. [Malware Analysis Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Analysis-Sharing)
   6. [Holistic Threat Intelligence Report Sharing]()
   7. [Shared Content Source Assessment]()
   8. [Managing Content Control]()
