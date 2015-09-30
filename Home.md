@@ -31,7 +31,7 @@
   3. [Incident Response](https://github.com/STIXProject/use-cases/wiki/Incident-Response)
   4. [Prioritizing Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Prioritizing-Cyber-Threats)
   5. [Managing Situational Awareness](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Managing-Situational-Awareness)
-3. [Management of Content Over Time]()
+3. [Management of Content Over Time](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Management-of-Content-Over-Time)
   1. [Create new content]()
   2. [Update content]()
 4. [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
