@@ -47,7 +47,7 @@
   6. [Holistic Threat Intelligence Report Sharing]()
   7. [Shared Content Source Assessment]()
   8. [Managing Content Control]()
-  9. [Security Tool Integration]()
+  9. [Security Tool Integration](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Security-Tool-Integration)
 
 
 # Detailed Use cases identified for STIX include:
