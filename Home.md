@@ -35,7 +35,7 @@
   1. [Create new content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Create-New-Content)
   2. [Update content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Update-Content)
 4. [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
-  1. [Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange]()
+  1. [Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Negotiation-Agreement-on-Technical-Factors-for-Cyber-Threat-Information-Exchange)
   2. [Management of Content Sharing Over Time]()
     1. [Publish content]()
     2. [Receive content]()
