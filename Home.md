@@ -172,6 +172,7 @@
     1. [Deploying Indicator Patterns for Cyber Threats]()
       1. [Deploying Decomposed Indicator Patterns for Cyber Threats]()
     2. [Event/Log (SIEM) Analysis]()
+    3. [Hunting]()
   3. [Incident Response](https://github.com/STIXProject/use-cases/wiki/Incident-Response)
     1. [Incident Analysis]()
     2. [Digital Forensics Investigation]()
