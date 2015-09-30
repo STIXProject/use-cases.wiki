@@ -33,7 +33,7 @@
   5. [Managing Situational Awareness](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Managing-Situational-Awareness)
 3. [Management of Content Over Time](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Management-of-Content-Over-Time)
   1. [Create new content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Create-New-Content)
-  2. [Update content]()
+  2. [Update content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Update-Content)
 4. [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
   1. [Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange]()
   2. [Management of Content Sharing Over Time]()
