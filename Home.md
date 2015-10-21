@@ -119,7 +119,7 @@
   1. [[Campaign Analysis|Use-Case:-Campaign-Analysis]]
     1. [[Campaign TTP Mapping Analysis|Use-Case:-Campaign-TTP-Mapping-Analysis]]
     1. [[Campaign Incident Mapping Analysis|Use-Case:-Campaign-Incident-Mapping-Analysis]]
-    1. [[Campaign Attribution Analysis|Use-Case:-Campaign-Attribution]]
+    1. [[Campaign Attribution Analysis|Use-Case:-Campaign-Attribution-Analysis]]
     1. [[Campaign Motivation Analysis|Use-Case:-Campaign-Motivation-Analysis]]
     1. [[Campaign Victim Targeting Analysis|Use-Case:-Campaign-Victim-Targeting-Analysis]]
   1. [[Incident Analysis|Use-Case:-Incident-Analysis]]
