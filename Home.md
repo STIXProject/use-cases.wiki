@@ -1,261 +1,261 @@
 
 # High Level Use cases identified for STIX include:
-1. [Analyzing Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Analyzing-Cyber-Threats)
-  1. [Incident Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Analysis)
-  1. [TTP Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Analysis)
-    1. [Attack Pattern Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Pattern-Analysis-and-Characterization)
-    1. [Malware Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Analysis-and-Characterization)
-    1. [Exploit Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Analysis-and-Characterization)
-    1. [Attack Tool Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Analysis-and-Characterization)
-    1. [Attack Infrastructure Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Analysis-and-Characterization)
-    1. [Victim Targeting Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-Analysis-and-Characterization)
-  1. [Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Analysis)
-    1. [Indicator Extraction](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction)
-    1. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
-    1. [Indicator Contextualization]()
-    1. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
-    1. [[Sighting Analysis|Use-Case:-Sighting-Analysis]] (replaces [Indicator Sighting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Sighting-Analysis))
-    1. [Indicator Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Comparative-Analysis)
-  1. [Threat Actor Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Characterization)
-  1. [Campaign Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Analysis)
-  1. [Exploit Target Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Target-Analysis)
-  1. [COA Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Analysis)
-  1. [CTI Report Scoping and Aggregation](https://github.com/STIXProject/use-cases/wiki/Use-Case:-CTI-Report-Scoping-and-Aggregation)
-  1. [Identifying Relationships Between Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Relationships-between-Content)
-  1. [Asserting Relationships Between Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Asserting-Relationships-Between-Content)
-  1. [Cyber Breach Analysis and Categorization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Breach-Analysis-and-Categorization)
-1. [Managing Cyber Threat Response Activities](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Managing-Cyber-Threat-Response-Activities)
-  1. [Cyber Threat Prevention](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Prevention)
-  1. [Cyber Threat Detection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Detection)
-  1. [Incident Response](https://github.com/STIXProject/use-cases/wiki/Incident-Response)
-  1. [Prioritizing Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Prioritizing-Cyber-Threats)
-  1. [Managing Situational Awareness](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Managing-Situational-Awareness)
-1. [Management of Content Over Time](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Management-of-Content-Over-Time)
-  1. [Create new content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Create-New-Content)
-  1. [Update content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Update-Content)
-1. [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
-  1. [Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Negotiation-Agreement-on-Technical-Factors-for-Cyber-Threat-Information-Exchange)
-  1. [Management of Content Sharing Over Time](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Management-of-Content-Sharing-Over-Time)
-    1. [Publish content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Publish-Content)
-    1. [Receive content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Receive-Content)
-    1. [Content Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Content-Comparative-Analysis)
-    1. [Reshare content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Reshare-Content)
-  1. [Cyber Threat Indicator Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Indicator-Sharing)
-  1. [Indicator Sighting Reporting](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Sighting-Reporting)
-  1. [Malware Analysis Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Analysis-Sharing)
-  1. [Holistic Threat Intelligence Report Sharing](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Holistic-Threat-Intelligence-Report-Sharing)
-  1. [Shared Content Source Assessment](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Shared-Content-Source-Assessment)
-  1. [Managing Content Control](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Managing-Content-Control)
-  1. [Security Tool Integration](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Security-Tool-Integration)
+1. [[Analyzing Cyber Threats|Use-Case:-Analyzing-Cyber-Threats]]
+  1. [[Incident Analysis|Use-Case:-Incident-Analysis]]
+  1. [[TTP Analysis|Use-Case:-TTP-Analysis]]
+    1. [[Attack Pattern Analysis and Characterization|Use-Case:-Attack-Pattern-Analysis-and-Characterization]]
+    1. [[Malware Analysis and Characterization|Use-Case:-Malware-Analysis-and-Characterization]]
+    1. [[Exploit Analysis and Characterization|Use-Case:-Exploit-Analysis-and-Characterization]]
+    1. [[Attack Tool Analysis and Characterization|Use-Case:-Attack-Tool-Analysis-and-Characterization]]
+    1. [[Attack Infrastructure Analysis and Characterization|Use-Case:-Attack-Infrastructure-Analysis-and-Characterization]]
+    1. [[Victim Targeting Analysis and Characterization|Use-Case:-Victim-Targeting-Analysis-and-Characterization]]
+  1. [[Indicator Analysis|Use-Case:-Indicator-Analysis]]
+    1. [[Indicator Extraction|Use-Case:-Indicator-Extraction]]
+    1. [[Specifying Indicator Patterns for Cyber Threats|Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats]]
+    1. [[Indicator Contextualization]]
+    1. [[COA Selection|Use-Case:-COA-Selection]]
+    1. [[[Sighting Analysis|Use-Case:-Sighting-Analysis]] (replaces [Indicator Sighting Analysis|Use-Case:-Indicator-Sighting-Analysis)]]
+    1. [[Indicator Comparative Analysis|Use-Case:-Indicator-Comparative-Analysis]]
+  1. [[Threat Actor Characterization|Use-Case:-Threat-Actor-Characterization]]
+  1. [[Campaign Analysis|Use-Case:-Campaign-Analysis]]
+  1. [[Exploit Target Analysis|Use-Case:-Exploit-Target-Analysis]]
+  1. [[COA Analysis|Use-Case:-COA-Analysis]]
+  1. [[CTI Report Scoping and Aggregation|Use-Case:-CTI-Report-Scoping-and-Aggregation]]
+  1. [[Identifying Relationships Between Content|Use-Case:-Identifying-Relationships-between-Content]]
+  1. [[Asserting Relationships Between Content|Use-Case:-Asserting-Relationships-Between-Content]]
+  1. [[Cyber Breach Analysis and Categorization|Use-Case:-Cyber-Breach-Analysis-and-Categorization]]
+1. [[Managing Cyber Threat Response Activities|Use-Case:-Managing-Cyber-Threat-Response-Activities]]
+  1. [[Cyber Threat Prevention|Use-Case:-Cyber-Threat-Prevention]]
+  1. [[Cyber Threat Detection|Use-Case:-Cyber-Threat-Detection]]
+  1. [[Incident Response|Incident-Response]]
+  1. [[Prioritizing Cyber Threats|Use-Case:-Prioritizing-Cyber-Threats]]
+  1. [[Managing Situational Awareness|Use-Case:-Managing-Situational-Awareness]]
+1. [[Management of Content Over Time|Use-Case:-Management-of-Content-Over-Time]]
+  1. [[Create new content|Use-Case:-Create-New-Content]]
+  1. [[Update content|Use-Case:-Update-Content]]
+1. [[Share Cyber Threat Information|Use-Case:-Share-Cyber-Threat-Information]]
+  1. [[Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange|Use-Case:-Negotiation-Agreement-on-Technical-Factors-for-Cyber-Threat-Information-Exchange]]
+  1. [[Management of Content Sharing Over Time|Use-Case:-Management-of-Content-Sharing-Over-Time]]
+    1. [[Publish content|Use-Case:-Publish-Content]]
+    1. [[Receive content|Use-Case:-Receive-Content]]
+    1. [[Content Comparative Analysis|Use-Case:-Content-Comparative-Analysis]]
+    1. [[Reshare content|Use-Case:-Reshare-Content]]
+  1. [[Cyber Threat Indicator Sharing|Use-Case:-Cyber-Threat-Indicator-Sharing]]
+  1. [[Indicator Sighting Reporting|Use-Case:-Indicator-Sighting-Reporting]]
+  1. [[Malware Analysis Sharing|Use-Case:-Malware-Analysis-Sharing]]
+  1. [[Holistic Threat Intelligence Report Sharing|Use-Case:-Holistic-Threat-Intelligence-Report-Sharing]]
+  1. [[Shared Content Source Assessment|Use-Case:-Shared-Content-Source-Assessment]]
+  1. [[Managing Content Control|Use-Case:-Managing-Content-Control]]
+  1. [[Security Tool Integration|Use-Case:-Security-Tool-Integration]]
 
 
 # Detailed Use cases identified for STIX include:
 
-1. [Analyzing Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Analyzing-Cyber-Threats)
-  1. [Threat Actor Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Characterization)
-    1. [Threat Actor Identity Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Identity-Analysis)
-    1. [Threat Actor Motivation Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Motivation-Analysis)
-    1. [Threat Actor Capability Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Capability-Analysis)
-    1. [Threat Actor Modus Operandi Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Modus-Operandi-Analysis)
-      1. [Threat Actor Kill Chain Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Kill-Chain-Analysis)
-      1. [TTP-to-KillChain Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-to-KillChain-Mapping-Analysis)
-      1. [Kill Chain Temporal Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Temporal-Analysis)
-    1. [Threat Actor Predictive Intent Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Threat-Actor-Predictive-Intent-Analysis)
-    1. [Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attribution-Analysis)
-      1. [Incident Attribution](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Attribution)
-      1. [Campaign Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Attribution)
-  1. [TTP Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Analysis)
-    1. [Attack Pattern Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Pattern-Analysis-and-Characterization)
-      1. [Attack Pattern Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Pattern-Comparative-Analysis)
-    1. [Malware Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Analysis-and-Characterization)
-      1. [Malware structural analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Structural-Analysis)
-      1. [Malware behavioral analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Behavioral-Analysis)
-      1. [Malware Reverse Engineering](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Reverse-Engineering)
-      1. [Malware Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Comparative-Analysis)
-        1. [Malware Family/Lineage Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Malware-Family-Lineage-Analysis)
-      1. [Collaborative Malware Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Collaborative-Malware-Analysis)
-    1. [Exploit Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Analysis-and-Characterization)
-      1. [Exploit Reverse Engineering](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Reverse-Engineering)
-    1. [Attack Tool Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Analysis-and-Characterization)
-      1. [Attack Tool Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Characterization)
-      1. [Attack Tool Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Attribution-Analysis)
-      1. [Attack Tool Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Comparative-Analysis)
-        1. [Attack Tool Family/Lineage Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Tool-Family-Lineage-Analysis)
-    1. [Attack Infrastructure Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Analysis-and-Characterization)
-      1. [Attack Infrastructure Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Characterization)
-      1. [Attack Infrastructure Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Attribution-Analysis)
-      1. [Attack Infrastructure Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Comparative-Analysis)
-        1. [Attack Infrastructure Family/Lineage Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attack-Infrastructure-Family-Lineage-Analysis)
-    1. [Attacker Persona Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Attacker-Persona-Analysis-and-Characterization)
-    1. [Victim Targeting Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-Analysis-and-Characterization)
-      1. [Victim Targeting by Identity Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-by-Identity-Characterization)
-      1. [Victim Targeting by System Type Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-by-System-Type-Characterization)
-      1. [Victim Targeting by Information Type Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-by-Information-Type-Characterization)
-      1. [Victim Targeting by Technical Context Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-by-Technical-Context-Characterization)
-    1. [TTP Exploit Targeting Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Exploit-Targeting-Analysis-and-Characterization)
-      1. [TTP Targeted Vulnerability Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Vulnerability-Identification)
-      1. [TTP Targeted Weakness Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Weakness-Identification)
-      1. [TTP Targeted Confifguration Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-Targeted-Configuration-Identification)
-    1. [Kill Chain Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Analysis)
-      1. [Kill Chain Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Characterization)
-      1. [Kill Chain Temporal Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Kill-Chain-Temporal-Analysis)
-      1. [TTP-to-KillChain Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-TTP-to-KillChain-Mapping-Analysis)
-  1. [Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Analysis)
-    1. [Indicator Extraction from Digital Forensics Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-Digital-Forensics-Analysis)
-    1. [Indicator Extraction from Malware Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-Malware-Analysis)
-    1. [Indicator Extraction from Sensor or Log Data](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-Sensor-or-Log-Data)
-    1. [Indicator Extraction from CTI](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction-from-CTI)
-    1. [Indicator Composition Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Composition-Analysis)
-    1. [Indicator-to-KillChain Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-to-KillChain-Mapping-Analysis)
-    1. [Indicator Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Comparative-Analysis)
-      1. [Indicator Duplication Identification](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Duplication-Identification)
-      1. [Indicator Deduplication](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Deduplication)
-    1. [Indicator Sighting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Sighting-Analysis)
-      1. [Victim Targeting Analysis and Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Victim-Targeting-Analysis-and-Characterization)
-    1. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
-      1. [Automated COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Automated-COA-Selection)
-      1. [Automated COA Transformation](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Automated-COA-Transformation)
-      1. [Automated COA Deployment](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Automated-COA-Deployment)
-  1. [Campaign Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Analysis)
-    1. [Campaign TTP Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-TTP-Mapping-Analysis)
-    1. [Campaign Incident Mapping Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Incident-Mapping-Analysis)
-    1. [Campaign Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Attribution)
-    1. [Campaign Motivation Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Motivation-Analysis)
-    1. [Campaign Victim Targeting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Campaign-Victim-Targeting-Analysis)
-  1. [Incident Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Analysis)
-    1. [Incident Timeline Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Timeline-Analysis)
-    1. [Incident Categorization Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Categorization-Analysis)
-    1. [Asset Risk Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Asset-Risk-Analysis)
-      1. [Asset Risk Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Asset-Risk-Characterization)
-    1. [Incident Impact Assessment](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Impact-Assessment)
-    1. [Incident Victim Targeting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Victim-Targeting-Analysis)
-    1. [Incident Indicator Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Indicator-Analysis)
-      1. [Indicator Extraction](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Extraction)
-      1. [Indicator Efficacy Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Efficacy-Analysis)
-    1. [Incident TTP Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-TTP-Analysis)
-    1. [Incident Attribution Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Attribution-Analysis)
-    1. [Intended Effect Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Intended-Effect-Analysis)
-    1. [Incident Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Incident-Comparative-Analysis)
-    1. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
-  1. [Exploit Target Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Target-Analysis)
-    1. [Vulnerability Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Vulnerability-Characterization)
-    1. [Weakness Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Weakness-Characterization)
-    1. [Configuration Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Configuration-Characterization)
-    1. [Exploit Target Susceptibility Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Exploit-Target-Susceptibility-Analysis)
-    1. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
-  1. [COA Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Analysis)
-    1. [COA Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Characterization)
-      1. [COA Structured Characterization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Structured-Characterization)
-    1. [COA Mapping to Purpose](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Mapping-to-Purpose)
-  1. [CTI Report Scoping and Aggregation](https://github.com/STIXProject/use-cases/wiki/Use-Case:-CTI-Report-Scoping-and-Aggregation)
-  1. [Identifying Relationships Between Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Relationships-between-Content)
-    1. [Identifying Duplicate Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Duplicate-Content)
-      1. [Identifying Exact Duplicate Content from the Same Producer](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Exact-Duplicate-Content-from-the-Same-Producer)
-      1. [Identifying Exact Duplicate Content from a different Producer](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Exact-Duplicate-Content-from-a-different-Producer)
-      1. [Identifying Partially Duplicate Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Identifying-Partially-Duplicate-Content)
-  1. [Asserting Relationships Between Content](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Asserting-Relationships-Between-Content)
-    1. [Qualifying Asserted Relationship Confidence](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Qualifying-Asserted-Relationship-Confidence)
-  1. [Cyber Breach Analysis and Categorization](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Breach-Analysis-and-Categorization)
-1. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
-  1. [Specifying Network Indicator Patterns for Cyber Threats]()
-  1. [Specifying Host/Endpoint Indicator Patterns for Cyber Threats]()
-  1. [Specifying Composite/Complex Indicator Patterns for Cyber Threats]()
-    1. [Specifying Relational Composite/Complex Indicator Patterns for Cyber Threats]()
-    1. [Specifying Logical Composite/Complex Indicator Patterns for Cyber Threats]()
-1. [Managing Cyber Threat Response Activities](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Managing-Cyber-Threat-Response-Activities)
-  1. [Cyber Threat Prevention](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Prevention)
-    1. [Deploying Indicator Patterns for Cyber Threats]()
-      1. [Deploying COAs for Cyber Threats]()
-        1. [Deploying Decomposed Indicator Patterns for Cyber Threats]()
-  1. [Cyber Threat Detection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Threat-Detection)
-    1. [Deploying Indicator Patterns for Cyber Threats]()
-      1. [Deploying Decomposed Indicator Patterns for Cyber Threats]()
-    1. [Event/Log (SIEM) Analysis]()
-    1. [Hunting]()
-  1. [Incident Response](https://github.com/STIXProject/use-cases/wiki/Incident-Response)
-    1. [Incident Analysis]()
-    1. [Digital Forensics Investigation]()
-      1. [Digital Forensic Information Containment]()
-      1. [Forensic examination]()
-        1. [Network forensic examination]()
-        1. [System forensic examination]()
-          1. [File forensic examination]()
-          1. [Memory forensic examination]()
-        1. [Media forensic examination]()
-      1. [Digital Trace Analysis and Capture]()
-      1. [Digital Forensic Information Provenance and Context Capture and Management]()
-      1. [Digital Forensic Tool Interoperability, Integration and Verification]()
-      1. [Forensic analysis and interpretation]()
-        1. [Digital Forensics Correlation and Differential Analysis]()
-        1. [Human Behavior Characterization via Digital Traces]()
-      1. [Digital Forensic Information Exchange]()
-      1. [Digital Forensics Archival]()
-    1. [Malware Analysis and Characterization]()
-    1. [Attack Pattern Extraction]()
-    1. [Cyber Incident Reporting]()
-      1. [Cyber Incident Breach Reporting](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Cyber-Incident-Breach-Reporting)
-    1. [Incident Management]()
-      1. [Incident Response Timeline Management]()
-      1. [Incident Response Contributor Tracking]()
-  1. [Prioritizing Cyber Threats]()
-    1. [Prioritizing Cyber Threats based on Motivation]()
-    1. [Prioritizing Cyber Threats based on Intended Effect]()
-    1. [Prioritizing Cyber Threats based on Victim Targeting]()
-    1. [Prioritizing Cyber Threats based on Technical Capability for Detection]()
-    1. [Prioritizing Cyber Threats based on Tempo of Activity]()
-  1.[Managing Situational Awareness]()
-    1. [CTI SA Visualization]()
-    1. [Mapping CTI to Asset Posture and General SA Information]()
-1. [Management of Content Over Time]()
-  1. [Create new content]()
-    1. [Assert confidence in content based on context]()
-  1. [Update content]()
-    1. [Refine/enhance content]()
-      1. [Refine/enhance content with additional content]()
-      1. [Refine/enhance content with additional context]()
-        1. [Modify confidence in content based on context]()
-1. [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
-  1. [Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange]()
-    1. [Negotiation/Agreement on Information Semantics and Structure]()
-    1. [Negotiation/Agreement on Information Serialization Format]()
-    1. [Negotiation/Agreement on Protocols for Exchange]()
-    1. [Negotiation/Agreement on Commitments regarding Managing Content Control]()
-  1. [Management of Content Sharing Over Time]()
-    1. [Publish content]()
-      1. [Publish new content]()
-      1. [Publish updated content (from originator)]()
-        1. [Publish refined/enhanced content (from originator)]()
-          1. [Publish refined/enhanced content with additional content (from originator)]()
-          1. [Publish refined/enhanced content with additional context (from originator)]()
-        1. [Publish corrected content (from originator)]()
-      1. [Publish updated content (from non-originator)]()
-        1. [Assert Low Confidence in Content (from non-originator)]()
-      1. [Revoke previously published content]()
-    1. [Receive content]()
-      1. [Receive new content (from originator)]()
-      1. [Receive new content (from non-originator)]()
-      1. [Receive updated content (from originator)]()
-      1. [Receive updated content (from non-originator)]()
-    1. [Content Comparative Analysis]()
-      1. [Content Duplication Identification]()
-      1. [Content Deduplication]()
-    1. [Reshare content]()
-  1. [Cyber Threat Indicator Sharing]()
-  1. [Indicator Sighting Reporting]()
-    1. [Simple Indicator Sighting Reporting (+1)]()
-    1. [Anonymized Indicator Sighting Reporting]()
-    1. [Indicator Sighting Reporting with Count]()
-    1. [Indicator Sighting Reporting with Specific Observation]()
-  1. [Malware Analysis Sharing]()
-  1. [Holistic Threat Intelligence Report Sharing]()
-  1. [Shared Content Source Assessment]()
-    1. [Assessing/Managing Trust for CTI Sources]()
-    1. [Assessing/Asserting Confidence in Shared Content]()
-  1. [Managing Content Control]()
-    1. [Asserting Data Markings on Content]()
-      1. [Asserting Handling Guidance on Content]()
-    1. [Interpreting Data Markings on Content]()
-    1. [Managing/Maintaining Data Markings on Content]()
+1. [[Analyzing Cyber Threats|Use-Case:-Analyzing-Cyber-Threats]]
+  1. [[Threat Actor Characterization|Use-Case:-Threat-Actor-Characterization]]
+    1. [[Threat Actor Identity Analysis|Use-Case:-Threat-Actor-Identity-Analysis]]
+    1. [[Threat Actor Motivation Analysis|Use-Case:-Threat-Actor-Motivation-Analysis]]
+    1. [[Threat Actor Capability Analysis|Use-Case:-Threat-Actor-Capability-Analysis]]
+    1. [[Threat Actor Modus Operandi Analysis|Use-Case:-Threat-Actor-Modus-Operandi-Analysis]]
+      1. [[Threat Actor Kill Chain Analysis|Use-Case:-Threat-Actor-Kill-Chain-Analysis]]
+      1. [[TTP-to-KillChain Mapping Analysis|Use-Case:-TTP-to-KillChain-Mapping-Analysis]]
+      1. [[Kill Chain Temporal Analysis|Use-Case:-Kill-Chain-Temporal-Analysis]]
+    1. [[Threat Actor Predictive Intent Analysis|Use-Case:-Threat-Actor-Predictive-Intent-Analysis]]
+    1. [[Attribution Analysis|Use-Case:-Attribution-Analysis]]
+      1. [[Incident Attribution|Use-Case:-Incident-Attribution]]
+      1. [[Campaign Attribution Analysis|Use-Case:-Campaign-Attribution]]
+  1. [[TTP Analysis|Use-Case:-TTP-Analysis]]
+    1. [[Attack Pattern Analysis and Characterization|Use-Case:-Attack-Pattern-Analysis-and-Characterization]]
+      1. [[Attack Pattern Comparative Analysis|Use-Case:-Attack-Pattern-Comparative-Analysis]]
+    1. [[Malware Analysis and Characterization|Use-Case:-Malware-Analysis-and-Characterization]]
+      1. [[Malware structural analysis|Use-Case:-Malware-Structural-Analysis]]
+      1. [[Malware behavioral analysis|Use-Case:-Malware-Behavioral-Analysis]]
+      1. [[Malware Reverse Engineering|Use-Case:-Malware-Reverse-Engineering]]
+      1. [[Malware Comparative Analysis|Use-Case:-Malware-Comparative-Analysis]]
+        1. [[Malware Family/Lineage Analysis|Use-Case:-Malware-Family-Lineage-Analysis]]
+      1. [[Collaborative Malware Analysis|Use-Case:-Collaborative-Malware-Analysis]]
+    1. [[Exploit Analysis and Characterization|Use-Case:-Exploit-Analysis-and-Characterization]]
+      1. [[Exploit Reverse Engineering|Use-Case:-Exploit-Reverse-Engineering]]
+    1. [[Attack Tool Analysis and Characterization|Use-Case:-Attack-Tool-Analysis-and-Characterization]]
+      1. [[Attack Tool Characterization|Use-Case:-Attack-Tool-Characterization]]
+      1. [[Attack Tool Attribution Analysis|Use-Case:-Attack-Tool-Attribution-Analysis]]
+      1. [[Attack Tool Comparative Analysis|Use-Case:-Attack-Tool-Comparative-Analysis]]
+        1. [[Attack Tool Family/Lineage Analysis|Use-Case:-Attack-Tool-Family-Lineage-Analysis]]
+    1. [[Attack Infrastructure Analysis and Characterization|Use-Case:-Attack-Infrastructure-Analysis-and-Characterization]]
+      1. [[Attack Infrastructure Characterization|Use-Case:-Attack-Infrastructure-Characterization]]
+      1. [[Attack Infrastructure Attribution Analysis|Use-Case:-Attack-Infrastructure-Attribution-Analysis]]
+      1. [[Attack Infrastructure Comparative Analysis|Use-Case:-Attack-Infrastructure-Comparative-Analysis]]
+        1. [[Attack Infrastructure Family/Lineage Analysis|Use-Case:-Attack-Infrastructure-Family-Lineage-Analysis]]
+    1. [[Attacker Persona Analysis and Characterization|Use-Case:-Attacker-Persona-Analysis-and-Characterization]]
+    1. [[Victim Targeting Analysis and Characterization|Use-Case:-Victim-Targeting-Analysis-and-Characterization]]
+      1. [[Victim Targeting by Identity Characterization|Use-Case:-Victim-Targeting-by-Identity-Characterization]]
+      1. [[Victim Targeting by System Type Characterization|Use-Case:-Victim-Targeting-by-System-Type-Characterization]]
+      1. [[Victim Targeting by Information Type Characterization|Use-Case:-Victim-Targeting-by-Information-Type-Characterization]]
+      1. [[Victim Targeting by Technical Context Characterization|Use-Case:-Victim-Targeting-by-Technical-Context-Characterization]]
+    1. [[TTP Exploit Targeting Analysis and Characterization|Use-Case:-TTP-Exploit-Targeting-Analysis-and-Characterization]]
+      1. [[TTP Targeted Vulnerability Identification|Use-Case:-TTP-Targeted-Vulnerability-Identification]]
+      1. [[TTP Targeted Weakness Identification|Use-Case:-TTP-Targeted-Weakness-Identification]]
+      1. [[TTP Targeted Confifguration Identification|Use-Case:-TTP-Targeted-Configuration-Identification]]
+    1. [[Kill Chain Analysis|Use-Case:-Kill-Chain-Analysis]]
+      1. [[Kill Chain Characterization|Use-Case:-Kill-Chain-Characterization]]
+      1. [[Kill Chain Temporal Analysis|Use-Case:-Kill-Chain-Temporal-Analysis]]
+      1. [[TTP-to-KillChain Mapping Analysis|Use-Case:-TTP-to-KillChain-Mapping-Analysis]]
+  1. [[Indicator Analysis|Use-Case:-Indicator-Analysis]]
+    1. [[Indicator Extraction from Digital Forensics Analysis|Use-Case:-Indicator-Extraction-from-Digital-Forensics-Analysis]]
+    1. [[Indicator Extraction from Malware Analysis|Use-Case:-Indicator-Extraction-from-Malware-Analysis]]
+    1. [[Indicator Extraction from Sensor or Log Data|Use-Case:-Indicator-Extraction-from-Sensor-or-Log-Data]]
+    1. [[Indicator Extraction from CTI|Use-Case:-Indicator-Extraction-from-CTI]]
+    1. [[Indicator Composition Analysis|Use-Case:-Indicator-Composition-Analysis]]
+    1. [[Indicator-to-KillChain Mapping Analysis|Use-Case:-Indicator-to-KillChain-Mapping-Analysis]]
+    1. [[Indicator Comparative Analysis|Use-Case:-Indicator-Comparative-Analysis]]
+      1. [[Indicator Duplication Identification|Use-Case:-Indicator-Duplication-Identification]]
+      1. [[Indicator Deduplication|Use-Case:-Indicator-Deduplication]]
+    1. [[Indicator Sighting Analysis|Use-Case:-Indicator-Sighting-Analysis]]
+      1. [[Victim Targeting Analysis and Characterization|Use-Case:-Victim-Targeting-Analysis-and-Characterization]]
+    1. [[COA Selection|Use-Case:-COA-Selection]]
+      1. [[Automated COA Selection|Use-Case:-Automated-COA-Selection]]
+      1. [[Automated COA Transformation|Use-Case:-Automated-COA-Transformation]]
+      1. [[Automated COA Deployment|Use-Case:-Automated-COA-Deployment]]
+  1. [[Campaign Analysis|Use-Case:-Campaign-Analysis]]
+    1. [[Campaign TTP Mapping Analysis|Use-Case:-Campaign-TTP-Mapping-Analysis]]
+    1. [[Campaign Incident Mapping Analysis|Use-Case:-Campaign-Incident-Mapping-Analysis]]
+    1. [[Campaign Attribution Analysis|Use-Case:-Campaign-Attribution]]
+    1. [[Campaign Motivation Analysis|Use-Case:-Campaign-Motivation-Analysis]]
+    1. [[Campaign Victim Targeting Analysis|Use-Case:-Campaign-Victim-Targeting-Analysis]]
+  1. [[Incident Analysis|Use-Case:-Incident-Analysis]]
+    1. [[Incident Timeline Analysis|Use-Case:-Incident-Timeline-Analysis]]
+    1. [[Incident Categorization Analysis|Use-Case:-Incident-Categorization-Analysis]]
+    1. [[Asset Risk Analysis|Use-Case:-Asset-Risk-Analysis]]
+      1. [[Asset Risk Characterization|Use-Case:-Asset-Risk-Characterization]]
+    1. [[Incident Impact Assessment|Use-Case:-Incident-Impact-Assessment]]
+    1. [[Incident Victim Targeting Analysis|Use-Case:-Incident-Victim-Targeting-Analysis]]
+    1. [[Incident Indicator Analysis|Use-Case:-Incident-Indicator-Analysis]]
+      1. [[Indicator Extraction|Use-Case:-Indicator-Extraction]]
+      1. [[Indicator Efficacy Analysis|Use-Case:-Indicator-Efficacy-Analysis]]
+    1. [[Incident TTP Analysis|Use-Case:-Incident-TTP-Analysis]]
+    1. [[Incident Attribution Analysis|Use-Case:-Incident-Attribution-Analysis]]
+    1. [[Intended Effect Analysis|Use-Case:-Intended-Effect-Analysis]]
+    1. [[Incident Comparative Analysis|Use-Case:-Incident-Comparative-Analysis]]
+    1. [[COA Selection|Use-Case:-COA-Selection]]
+  1. [[Exploit Target Analysis|Use-Case:-Exploit-Target-Analysis]]
+    1. [[Vulnerability Characterization|Use-Case:-Vulnerability-Characterization]]
+    1. [[Weakness Characterization|Use-Case:-Weakness-Characterization]]
+    1. [[Configuration Characterization|Use-Case:-Configuration-Characterization]]
+    1. [[Exploit Target Susceptibility Analysis|Use-Case:-Exploit-Target-Susceptibility-Analysis]]
+    1. [[COA Selection|Use-Case:-COA-Selection]]
+  1. [[COA Analysis|Use-Case:-COA-Analysis]]
+    1. [[COA Characterization|Use-Case:-COA-Characterization]]
+      1. [[COA Structured Characterization|Use-Case:-COA-Structured-Characterization]]
+    1. [[COA Mapping to Purpose|Use-Case:-COA-Mapping-to-Purpose]]
+  1. [[CTI Report Scoping and Aggregation|Use-Case:-CTI-Report-Scoping-and-Aggregation]]
+  1. [[Identifying Relationships Between Content|Use-Case:-Identifying-Relationships-between-Content]]
+    1. [[Identifying Duplicate Content|Use-Case:-Identifying-Duplicate-Content]]
+      1. [[Identifying Exact Duplicate Content from the Same Producer|Use-Case:-Identifying-Exact-Duplicate-Content-from-the-Same-Producer]]
+      1. [[Identifying Exact Duplicate Content from a different Producer|Use-Case:-Identifying-Exact-Duplicate-Content-from-a-different-Producer]]
+      1. [[Identifying Partially Duplicate Content|Use-Case:-Identifying-Partially-Duplicate-Content]]
+  1. [[Asserting Relationships Between Content|Use-Case:-Asserting-Relationships-Between-Content]]
+    1. [[Qualifying Asserted Relationship Confidence|Use-Case:-Qualifying-Asserted-Relationship-Confidence]]
+  1. [[Cyber Breach Analysis and Categorization|Use-Case:-Cyber-Breach-Analysis-and-Categorization]]
+1. [[Specifying Indicator Patterns for Cyber Threats|Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats]]
+  1. [[Specifying Network Indicator Patterns for Cyber Threats]]
+  1. [[Specifying Host/Endpoint Indicator Patterns for Cyber Threats]]
+  1. [[Specifying Composite/Complex Indicator Patterns for Cyber Threats]]
+    1. [[Specifying Relational Composite/Complex Indicator Patterns for Cyber Threats]]
+    1. [[Specifying Logical Composite/Complex Indicator Patterns for Cyber Threats]]
+1. [[Managing Cyber Threat Response Activities|Use-Case:-Managing-Cyber-Threat-Response-Activities]]
+  1. [[Cyber Threat Prevention|Use-Case:-Cyber-Threat-Prevention]]
+    1. [[Deploying Indicator Patterns for Cyber Threats]]
+      1. [[Deploying COAs for Cyber Threats]]
+        1. [[Deploying Decomposed Indicator Patterns for Cyber Threats]]
+  1. [[Cyber Threat Detection|Use-Case:-Cyber-Threat-Detection]]
+    1. [[Deploying Indicator Patterns for Cyber Threats]]
+      1. [[Deploying Decomposed Indicator Patterns for Cyber Threats]]
+    1. [[Event/Log (SIEM) Analysis]]
+    1. [[Hunting]]
+  1. [[Incident Response|Incident-Response]]
+    1. [[Incident Analysis]]
+    1. [[Digital Forensics Investigation]]
+      1. [[Digital Forensic Information Containment]]
+      1. [[Forensic examination]]
+        1. [[Network forensic examination]]
+        1. [[System forensic examination]]
+          1. [[File forensic examination]]
+          1. [[Memory forensic examination]]
+        1. [[Media forensic examination]]
+      1. [[Digital Trace Analysis and Capture]]
+      1. [[Digital Forensic Information Provenance and Context Capture and Management]]
+      1. [[Digital Forensic Tool Interoperability, Integration and Verification]]
+      1. [[Forensic analysis and interpretation]]
+        1. [[Digital Forensics Correlation and Differential Analysis]]
+        1. [[Human Behavior Characterization via Digital Traces]]
+      1. [[Digital Forensic Information Exchange]]
+      1. [[Digital Forensics Archival]]
+    1. [[Malware Analysis and Characterization]]
+    1. [[Attack Pattern Extraction]]
+    1. [[Cyber Incident Reporting]]
+      1. [[Cyber Incident Breach Reporting|Use-Case:-Cyber-Incident-Breach-Reporting]]
+    1. [[Incident Management]]
+      1. [[Incident Response Timeline Management]]
+      1. [[Incident Response Contributor Tracking]]
+  1. [[Prioritizing Cyber Threats]]
+    1. [[Prioritizing Cyber Threats based on Motivation]]
+    1. [[Prioritizing Cyber Threats based on Intended Effect]]
+    1. [[Prioritizing Cyber Threats based on Victim Targeting]]
+    1. [[Prioritizing Cyber Threats based on Technical Capability for Detection]]
+    1. [[Prioritizing Cyber Threats based on Tempo of Activity]]
+  1.[[Managing Situational Awareness]]
+    1. [[CTI SA Visualization]]
+    1. [[Mapping CTI to Asset Posture and General SA Information]]
+1. [[Management of Content Over Time]]
+  1. [[Create new content]]
+    1. [[Assert confidence in content based on context]]
+  1. [[Update content]]
+    1. [[Refine/enhance content]]
+      1. [[Refine/enhance content with additional content]]
+      1. [[Refine/enhance content with additional context]]
+        1. [[Modify confidence in content based on context]]
+1. [[Share Cyber Threat Information|Use-Case:-Share-Cyber-Threat-Information]]
+  1. [[Negotiation/Agreement on Technical Factors for Cyber Threat Information Exchange]]
+    1. [[Negotiation/Agreement on Information Semantics and Structure]]
+    1. [[Negotiation/Agreement on Information Serialization Format]]
+    1. [[Negotiation/Agreement on Protocols for Exchange]]
+    1. [[Negotiation/Agreement on Commitments regarding Managing Content Control]]
+  1. [[Management of Content Sharing Over Time]]
+    1. [[Publish content]]
+      1. [[Publish new content]]
+      1. [[Publish updated content (from originator)]]
+        1. [[Publish refined/enhanced content (from originator)]]
+          1. [[Publish refined/enhanced content with additional content (from originator)]]
+          1. [[Publish refined/enhanced content with additional context (from originator)]]
+        1. [[Publish corrected content (from originator)]]
+      1. [[Publish updated content (from non-originator)]]
+        1. [[Assert Low Confidence in Content (from non-originator)]]
+      1. [[Revoke previously published content]]
+    1. [[Receive content]]
+      1. [[Receive new content (from originator)]]
+      1. [[Receive new content (from non-originator)]]
+      1. [[Receive updated content (from originator)]]
+      1. [[Receive updated content (from non-originator)]]
+    1. [[Content Comparative Analysis]]
+      1. [[Content Duplication Identification]]
+      1. [[Content Deduplication]]
+    1. [[Reshare content]]
+  1. [[Cyber Threat Indicator Sharing]]
+  1. [[Indicator Sighting Reporting]]
+    1. [[Simple Indicator Sighting Reporting (+1)]]
+    1. [[Anonymized Indicator Sighting Reporting]]
+    1. [[Indicator Sighting Reporting with Count]]
+    1. [[Indicator Sighting Reporting with Specific Observation]]
+  1. [[Malware Analysis Sharing]]
+  1. [[Holistic Threat Intelligence Report Sharing]]
+  1. [[Shared Content Source Assessment]]
+    1. [[Assessing/Managing Trust for CTI Sources]]
+    1. [[Assessing/Asserting Confidence in Shared Content]]
+  1. [[Managing Content Control]]
+    1. [[Asserting Data Markings on Content]]
+      1. [[Asserting Handling Guidance on Content]]
+    1. [[Interpreting Data Markings on Content]]
+    1. [[Managing/Maintaining Data Markings on Content]]
 
 
 
