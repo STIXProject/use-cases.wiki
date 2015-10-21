@@ -14,7 +14,7 @@
     1. [[Specifying Indicator Patterns for Cyber Threats|Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats]]
     1. [[Indicator Contextualization]]
     1. [[COA Selection|Use-Case:-COA-Selection]]
-    1. [[[Sighting Analysis|Use-Case:-Sighting-Analysis]] (replaces [[Indicator Sighting Analysis|Use-Case:-Indicator-Sighting-Analysis]])
+    1. [[Sighting Analysis|Use-Case:-Sighting-Analysis]] (replaces [[Indicator Sighting Analysis|Use-Case:-Indicator-Sighting-Analysis]])
     1. [[Indicator Comparative Analysis|Use-Case:-Indicator-Comparative-Analysis]]
   1. [[Threat Actor Characterization|Use-Case:-Threat-Actor-Characterization]]
   1. [[Campaign Analysis|Use-Case:-Campaign-Analysis]]
