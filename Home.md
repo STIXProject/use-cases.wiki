@@ -15,6 +15,7 @@
     2. [Specifying Indicator Patterns for Cyber Threats](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats)
     3. [Indicator Contextualization]()
     4. [COA Selection](https://github.com/STIXProject/use-cases/wiki/Use-Case:-COA-Selection)
+
     ~~~5. [Indicator Sighting Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Sighting-Analysis)~~~
     1. [Sighting Analysis](Use-Case:-Sighting-Analysis)
     6. [Indicator Comparative Analysis](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Indicator-Comparative-Analysis)
