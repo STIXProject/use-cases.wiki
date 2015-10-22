@@ -203,7 +203,7 @@
     1. [[Prioritizing Cyber Threats based on Victim Targeting]]
     1. [[Prioritizing Cyber Threats based on Technical Capability for Detection]]
     1. [[Prioritizing Cyber Threats based on Tempo of Activity]]
-1.[[Managing Situational Awareness]]
+1. [[Managing Situational Awareness]]
   1. [[CTI SA Visualization]]
   1. [[Mapping CTI to Asset Posture and General SA Information]]
 1. [[Management of Content Over Time]]
