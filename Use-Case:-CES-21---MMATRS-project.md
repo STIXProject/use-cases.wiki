@@ -6,7 +6,7 @@
 
 **Abstraction Level (High, Medium or Low)**: Medium
 
-**Related Use Cases**: either [[Specifying Indicator Patterns for Cyber Threats|Use-Case%:-Specifying-Indicator-Patterns-for-Cyber-Threats]] or [[Cyber Threat Detection|Use-Case:-Cyber-Threat-Detection]]
+**Related Use Cases**: either [[Specifying Indicator Patterns for Cyber Threats|Use-Case:-Specifying-Indicator-Patterns-for-Cyber-Threats]] or [[Cyber Threat Detection|Use-Case:-Cyber-Threat-Detection]]
 
 **Description**: 
 The objective is to be able to detect malicious activities in an ICS/SCADA environment.  This happens through correlation between log information, network traffic and possibly other event information.
