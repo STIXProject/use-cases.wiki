@@ -162,6 +162,7 @@
   1. [[Specifying Composite/Complex Indicator Patterns for Cyber Threats]]
     1. [[Specifying Relational Composite/Complex Indicator Patterns for Cyber Threats]]
     1. [[Specifying Logical Composite/Complex Indicator Patterns for Cyber Threats]]
+  1. [[CES-21 MMATRS project|Use-Case:-CES-21---MMATRS-project]]
 1. [[Managing Cyber Threat Response Activities|Use-Case:-Managing-Cyber-Threat-Response-Activities]]
   1. [[Cyber Threat Prevention|Use-Case:-Cyber-Threat-Prevention]]
     1. [[Deploying Indicator Patterns for Cyber Threats]]
