@@ -1,10 +1,10 @@
-Abstraction Level (High, Medium or Low): High (replace with your value)
+### Abstraction Level (High, Medium or Low): Medium
 
-Related Use Cases: Related use case (replace with your content)
+### Related Use Cases: Analyzing Cyber Threats (at High Level of Abstraction)
 
-Description: Use case objective and flow description (replace with your content)
+### Description: Human Cybersecurity Threat Analyst in a 
 
-Stakeholders/Goals:
+### Stakeholders/Goals:
 
     Stakeholder: Stakeholder description 
         Goal: Goal description 
