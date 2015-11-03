@@ -47,4 +47,7 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 
 **Optional Information Profile**
 
+* Alternative ID (typically for external system generated sightings)
 * Time of observation
+* Data Markings (typically for org-to-org sharing/sighting)
+* Confidence
