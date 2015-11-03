@@ -38,8 +38,12 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 
 **Minimum Information Profile**
 
+* ID
 * Indicator reference
 * Observation details (e.g. outgoing network connection to 34.122.3.89)
 * Sighting Source ("sighter" identity)
-* Optional: Time of observation
-* Optional: Details of method of detection (e.g. tool used)
+
+**Optional Information Profile**
+
+* Time of observation
+* Details of method of detection (e.g. tool used)
