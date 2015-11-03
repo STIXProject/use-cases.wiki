@@ -40,7 +40,11 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 
 **Minimum Information Profile**
 
+* ID
 * Indicator reference
 * "Count" of sighting occurrences
 * Sighting Source ("sighter" identity)
-* Optional: Time of observation
+
+**Optional Information Profile**
+
+* Time of observation
