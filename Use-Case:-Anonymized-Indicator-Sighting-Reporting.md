@@ -39,4 +39,13 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 **Minimum Information Profile**
 
 * Indicator reference
-* Optional: Time of observation
+
+**Optional Information Profile**
+
+* Alternative ID (typically for external system generated sightings)
+* Time of observation
+* "Count" of sighting occurrences
+* Observation details (e.g. outgoing network connection to 34.122.3.89)
+* Details of method of detection (e.g. tool used)
+* Data Markings (typically for org-to-org sharing/sighting)
+* Confidence
