@@ -35,3 +35,8 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 3. Entity B deploys capabilities to collect observations and attempt to match them against the pattern defined by the Indicator
 4. Entity B finds an observation matching the pattern defined by the Indicator
 5. Entity B transmits a simple report to Entity A that references the Indicator, indicates that the Indicator was observed and identifies Entity B as the sighter
+
+**Minimum Information Profile**
+
+* Indicator reference
+* Sighting Source ("sighter" identity)
