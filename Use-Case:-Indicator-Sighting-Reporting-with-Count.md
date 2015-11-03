@@ -43,3 +43,4 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 * Indicator reference
 * "Count" of sighting occurrences
 * Sighting Source ("sighter" identity)
+* Optional: Time of observation
