@@ -42,3 +42,4 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 * Observation details (e.g. outgoing network connection to 34.122.3.89)
 * Sighting Source ("sighter" identity)
 * Optional: Time of observation
+* Optional: Details of method of detection (e.g. tool used)
