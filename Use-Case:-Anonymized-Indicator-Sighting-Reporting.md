@@ -39,3 +39,4 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 **Minimum Information Profile**
 
 * Indicator reference
+* Optional: Time of observation
