@@ -1,18 +1,28 @@
 ### Indicator Sighting Reporting
 
+**Pre-1.2.1 Use Case (True/False)**: True
+
+**Relevant to which SCs (STIX/TAXII/CybOX)**: STIX/TAXII/CybOX
+
 **Abstraction Level (High, Medium or Low)**: High
 
-**Related Use Cases**: Sub-use-case of [Share Cyber Threat Information](https://github.com/STIXProject/use-cases/wiki/Use-Case:-Share-Cyber-Threat-Information)
+**Related Use Cases**: Related use case (replace with your content)
 
-**Description**: Use case objective and flow description (replace with your content)
+**Description**: A recipient of an Indicator provides a report to the producer of the Indicator that an observation was made matching the pattern defined by the Indicator.
+NOTE: the producer and recipient of the Indicator may exist within the same organization or in different organizations.
 
 **Stakeholders/Goals**:
-* Stakeholder: Stakeholder description (replace with your content)
- * Goal: Goal description (replace with your content)
+* Stakeholder: Indicator Producer
+ * Goal: Share patterns indicating malicious activity to assist others in detecting it
+ * Goal: Receive back reports of where particular malicious activity may be occurring to better understand that activity and its potential impact on the producer
+* Stakeholder: Indicator Recipient/Sighter
+ * Goal: Share back sighting with producer to engender trust, encourage future sharing from producer, and to assist in collective defense
 
 **Preconditions:**
 
-1. Precondition description (replace with your content)
+1. An Indicator exists
+2. An observation was made matching the pattern defined by the Indicator
+3. The "sighter" of the Indicator knows how and to who to report the sighting
 
 **Dependencies:**
 
@@ -20,4 +30,12 @@
 
 **Main Success Scenario**:
 
-1. Scenario description (replace with your content)
+1. Entity A produces an Indicator
+2. Entity A shares the Indicator with Entity B (could be in the same org or different orgs)
+3. Entity B deploys capabilities to collect observations and attempt to match them against the pattern defined by the Indicator
+4. Entity B finds an observation matching the pattern defined by the Indicator
+5. Entity B transmits a report to Entity A that references the Indicator, indicates that the Indicator was observed and identifies Entity B as the sighter
+
+**Minimum Information Profile**
+
+* Indicator reference
