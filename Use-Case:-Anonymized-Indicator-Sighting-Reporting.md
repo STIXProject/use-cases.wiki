@@ -38,6 +38,7 @@ NOTE: the producer and recipient of the Indicator may exist within the same orga
 
 **Minimum Information Profile**
 
+* ID
 * Indicator reference
 
 **Optional Information Profile**
