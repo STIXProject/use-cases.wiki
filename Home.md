@@ -245,7 +245,7 @@
   1. [[Indicator Sighting Reporting|Use-Case:-Indicator-Sighting-Reporting]]
     1. [[Simple Indicator Sighting Reporting (+1)|Use-Case:-Simple-Indicator-Sighting-Reporting-(+1)]]
     1. [[Anonymized Indicator Sighting Reporting|Use-Case:-Anonymized-Indicator-Sighting-Reporting]]
-    1. [[Indicator Sighting Reporting with Count]]
+    1. [[Indicator Sighting Reporting with Count|Use-Case:-Indicator-Sighting-Reporting-with-Count]]
     1. [[Indicator Sighting Reporting with Specific Observation]]
   1. [[Malware Analysis Sharing]]
   1. [[Holistic Threat Intelligence Report Sharing]]
